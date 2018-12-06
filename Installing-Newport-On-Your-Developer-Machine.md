@@ -28,6 +28,8 @@ npm install
 npm start
 ```
 
-## 3. Open the preview tool in your web browser by going to `http://localhost:3003/local/preview`
+## 3. Open the preview tool in your web browser
+
+The link for the preview tool should be in your terminal, but it is usually hosted at: [http://localhost:3003/local/preview](http://localhost:3003/local/preview)
 
 [[https://github.com/vlocityinc/newport-design-system/blob/master/docs/Previewer.png|alt=Previewer]]
