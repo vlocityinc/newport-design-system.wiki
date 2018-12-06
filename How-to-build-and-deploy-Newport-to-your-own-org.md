@@ -50,16 +50,11 @@ For the contents enter:
         <head>
             <meta name="viewport"
                   content="width=device-width, initial-scale=1.0, maximum-scale=1, user-scalable=0" />
-            <apex:slds />
-            <style>
-                body {
-                   margin: 1em !important;
-                }
-            </style>
+            <link rel="stylesheet" href="{!URLFOR($Resource.newportdesignsystem, '/assets/styles/vlocity-newport-design-system.css')}" />
         </head>
 
         <body >
-            <div ng-app="OmniScriptUniversal" class="vlocity via-slds slds-scope">
+            <div ng-app="OmniScriptUniversal" class="vlocity via-nds">
                 <vlc-slds-lightning-banner title="OmniScriptTitle"></vlc-slds-lightning-banner>
                 <vlocity_ins:BusinessProcessComponent strOmniScriptId="{!$CurrentPage.parameters.designerPreviewId}"
                                                      previewMode="{!$CurrentPage.parameters.previewEmbedded}"
