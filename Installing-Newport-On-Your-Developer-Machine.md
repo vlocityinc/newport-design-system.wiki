@@ -1,11 +1,11 @@
-1. Clone the github repo:
+## 1. Clone the github repo:
 
 ```
 git clone git@github.com:vlocityinc/newport-design-system.git
 cd newport-design-system
 ```
 
-1 a) Optional Step - change the branch to the that matches your installed Vlocity Salesforce managed package.
+### 1 a) Optional Step - change the branch to the that matches your installed Vlocity Salesforce managed package.
 
 For example if you're managed package is Insurance v104 then run:
 
@@ -21,13 +21,13 @@ git branch -ls
 
 If you're unsure which one to use then ask your Vlocity Support Rep to help you choose correctly. 
 
-2. Install the dependencies and start the preview tool:
+## 2. Install the dependencies and start the preview tool:
 
 ```
 npm install
 npm start
 ```
 
-2. Open the preview tool in your web browser by going to `http://localhost:3003/local/preview`
+## 3. Open the preview tool in your web browser by going to `http://localhost:3003/local/preview`
 
 [[https://github.com/vlocityinc/newport-design-system/blob/master/docs/Previewer.png|alt=Previewer]]
