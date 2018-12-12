@@ -2,7 +2,7 @@ This page covers the basics of the Previewer, the structure of components, how t
 
 ## Using the Previewer
 
-[[https://github.com/vlocityinc/newport-design-system/blob/master/docs/previewer.v1.jpg|alt=previewer component/variant/modifier selection]]
+[[https://github.com/vlocityinc/newport-design-system/blob/master/docs/previewer.v1.png|alt=previewer component/variant/modifier selection]]
 
 The previewer is an interactive tool for creating components.
 
