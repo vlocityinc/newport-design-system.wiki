@@ -5,7 +5,7 @@ In this short example we'll look at the steps to take a Newport button from look
 
 to:
 
-[[https://github.com/vlocityinc/newport-design-system/blob/master/docs/customised-newport-brand-default-button.png|alt=Customised Newport Design System Brand Button]]
+[[https://github.com/vlocityinc/newport-design-system/blob/master/docs/customised-newport-brand-default-button_png.png|alt=Customised Newport Design System Brand Button]]
 
 ### Prerequisites
 
